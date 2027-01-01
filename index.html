@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PrimaThink | Digital Services and Consultation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Ubuntu:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="logo" href="#home">PrimaThink</a>
+      <button class="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><button class="btn" data-open>Get Consultation</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Digital Marketing &amp; Web Development Company</h1>
+          <p>We are a Full-Stack Digital Transformation Company, helping brands build and grow their presence online.</p>
+          <ul class="pillars">
+            <li>Strategic Brand Consulting</li><li>Design &amp; Strategic Marketing</li><li>Grow Your Business</li><li>ROI Driven Performance</li><li>Certified Experts</li>
+          </ul>
+          <button class="btn btn-lg" data-open>Get Consultation</button>
+        </div>
+        <div class="screen" aria-hidden="true"><div class="bars"><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="process">
+      <h2>How a project moves</h2>
+      <div class="tabs" role="tablist" aria-label="Workflow stages">
+        <button role="tab" id="t1" aria-controls="panel" aria-selected="true" data-step="0">1. Project Research</button>
+        <button role="tab" id="t2" aria-controls="panel" aria-selected="false" tabindex="-1" data-step="1">2. Wireframes</button>
+        <button role="tab" id="t3" aria-controls="panel" aria-selected="false" tabindex="-1" data-step="2">3. Design</button>
+        <button role="tab" id="t4" aria-controls="panel" aria-selected="false" tabindex="-1" data-step="3">4. Development</button>
+      </div>
+      <div class="panel" id="panel" role="tabpanel" aria-labelledby="t1" tabindex="0">
+        <h3></h3>
+        <p></p>
+      </div>
+    </section>
+
+    <section class="band section" id="services">
+      <div class="wrap">
+        <h2>Services</h2>
+        <div class="filters" aria-label="Filter services">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="marketing" aria-pressed="false">Digital Marketing</button>
+          <button data-filter="tech" aria-pressed="false">Web &amp; Tech</button>
+        </div>
+        <div class="grid">
+          <article class="card" data-category="marketing"><h3>SEO</h3><p>Get found by people already searching for what you sell.</p><button class="btn btn-line" data-open="SEO">Request Quote</button></article>
+          <article class="card" data-category="marketing"><h3>Social Media Marketing</h3><p>Build a recognisable brand with planned content and community replies.</p><button class="btn btn-line" data-open="Social Media Marketing">Request Quote</button></article>
+          <article class="card" data-category="marketing"><h3>Paid Ads (PPC)</h3><p>Bring in leads quickly with targeted, measured ad campaigns.</p><button class="btn btn-line" data-open="Paid Ads (PPC)">Request Quote</button></article>
+          <article class="card" data-category="tech"><h3>Website Development</h3><p>Fast, responsive websites that explain your business clearly.</p><button class="btn btn-line" data-open="Website Development">Request Quote</button></article>
+          <article class="card" data-category="tech"><h3>E-Commerce</h3><p>Sell online with product, cart and payment flows you can manage.</p><button class="btn btn-line" data-open="E-Commerce">Request Quote</button></article>
+          <article class="card" data-category="tech"><h3>Website Maintenance</h3><p>Updates, backups and fixes that keep your site dependable.</p><button class="btn btn-line" data-open="Website Maintenance">Request Quote</button></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="testimonials">
+      <h2>What clients say</h2>
+      <div class="slider" aria-roledescription="carousel" aria-label="Testimonials">
+        <div class="viewport">
+          <div class="track">
+            <figure class="slide"><blockquote>Our ad campaigns finally have clear numbers behind them, and the leads have improved.</blockquote><figcaption>Sample client, retail brand</figcaption></figure>
+            <figure class="slide"><blockquote>The banner designs were sharp and arrived when promised.</blockquote><figcaption>Sample client, software startup</figcaption></figure>
+            <figure class="slide"><blockquote>They stayed patient through a tricky remarketing setup and got it working.</blockquote><figcaption>Sample client, online store</figcaption></figure>
+          </div>
+        </div>
+        <div class="controls">
+          <button class="btn btn-line prev">Previous</button>
+          <div class="dots"></div>
+          <button class="btn btn-line next">Next</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap cols">
+      <div><h3>Services</h3><a href="#services">SEO</a><a href="#services">Social Media Marketing</a><a href="#services">Paid Ads</a><a href="#services">Website Development</a></div>
+      <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#process">Process</a><a href="#services">Services</a><a href="#testimonials">Testimonials</a></div>
+      <div><h3>Training</h3><a href="https://primathink.com/digital-marketing-training/">Digital Marketing</a><a href="https://primathink.com/react-js-training-in-amravati/">React JS</a><a href="https://primathink.com/php-training-project-development-in-amravati/">PHP</a><a href="https://primathink.com/python-classes-in-amravati/">Python</a></div>
+      <div><h3>Locations</h3><p>Pune</p><p>Nagpur</p><p>Amravati</p><a href="tel:09890544466">9890544466</a></div>
+    </div>
+  </footer>
+
+  <dialog class="modal" aria-labelledby="modal-title">
+    <div class="modal-body">
+      <button class="close" aria-label="Close">&times;</button>
+      <h2 id="modal-title">Get a consultation</h2>
+      <form novalidate>
+        <label for="name">Full Name</label>
+        <input id="name" name="name" autocomplete="name" aria-describedby="name-err">
+        <small id="name-err"></small>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-err">
+        <small id="email-err"></small>
+        <label for="phone">Phone Number</label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" aria-describedby="phone-err">
+        <small id="phone-err"></small>
+        <label for="service">Service Interested In</label>
+        <select id="service" name="service" aria-describedby="service-err">
+          <option value="">Select a service</option>
+          <option>SEO</option><option>Social Media Marketing</option><option>Paid Ads (PPC)</option>
+          <option>Website Development</option><option>E-Commerce</option><option>Website Maintenance</option>
+        </select>
+        <small id="service-err"></small>
+        <label for="brief">Project Brief</label>
+        <textarea id="brief" name="brief" rows="3" aria-describedby="brief-err"></textarea>
+        <small id="brief-err"></small>
+        <button class="btn btn-lg" type="submit">Send inquiry</button>
+      </form>
+      <div class="success" role="status" tabindex="-1" hidden>
+        <h3>Inquiry sent</h3>
+        <p></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
